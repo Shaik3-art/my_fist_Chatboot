@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: MLOPS-PROJECT-1
+Version: 0.1
+Author: Sohail
+Requires-Dist: pandas
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: requires-dist
